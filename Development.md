@@ -56,6 +56,7 @@
 * [Real Time Apps with TypeScript: Integrating Web Sockets, Node & Angular](https://medium.com/dailyjs/real-time-apps-with-typescript-integrating-web-sockets-node-angular-e2b57cbd1ec1)
 * [About READMEs](https://help.github.com/articles/about-readmes/)
 * [Angular Router: Query Parameters](https://alligator.io/angular/query-parameters/)
+* [Deploying on Google Firebase](https://firebase.google.com/docs/hosting/deploying)
 * [Deploying Node.js Apps on Heroku](https://devcenter.heroku.com/articles/deploying-nodejs)
 
 
