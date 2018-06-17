@@ -62,3 +62,5 @@
 * [Express web framework (Node.js/JavaScript)](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs)
 * [Node.js apps on Firebase Hosting Crash Course](https://youtu.be/LOeioOKUKI8)
 * [About READMEs](https://help.github.com/articles/about-readmes/)
+* [Angular Router: Query Parameters](https://alligator.io/angular/query-parameters/)
+
