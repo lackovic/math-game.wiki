@@ -62,4 +62,6 @@
 * [Node.js apps on Firebase Hosting Crash Course](https://youtu.be/LOeioOKUKI8)
 * [About READMEs](https://help.github.com/articles/about-readmes/)
 * [Angular Router: Query Parameters](https://alligator.io/angular/query-parameters/)
+* [Deploying Node.js Apps on Heroku](https://devcenter.heroku.com/articles/deploying-nodejs)
+
 
