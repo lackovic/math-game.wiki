@@ -29,6 +29,7 @@
     "files.autoSave": true,
     "files.exclude": {
         "client/node_modules/": true,
+        "client/firebase/public": true,
         "server/node_modules/": true,
         "server/dist/": true
     }
