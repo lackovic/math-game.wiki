@@ -54,7 +54,6 @@
 * [Bootstrap 4 components](https://getbootstrap.com/docs/4.0/components/alerts/)
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Real Time Apps with TypeScript: Integrating Web Sockets, Node & Angular](https://medium.com/dailyjs/real-time-apps-with-typescript-integrating-web-sockets-node-angular-e2b57cbd1ec1)
-* [HTTP and Websockets: Understanding the capabilities of today’s web communication technologies](https://medium.com/platform-engineer/web-api-design-35df8167460)
 * [About READMEs](https://help.github.com/articles/about-readmes/)
 * [Angular Router: Query Parameters](https://alligator.io/angular/query-parameters/)
 * [Deploying Node.js Apps on Heroku](https://devcenter.heroku.com/articles/deploying-nodejs)
