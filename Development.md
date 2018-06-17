@@ -28,10 +28,11 @@
     "editor.mouseWheelZoom": true,
     "files.autoSave": true,
     "files.exclude": {
-        "client/node_modules/": true,
+        "client/node_modules": true,
+        "client/dist": true,
         "client/firebase/public": true,
-        "server/node_modules/": true,
-        "server/dist/": true
+        "server/node_modules": true,
+        "server/dist": true
     }
 }
 ```
