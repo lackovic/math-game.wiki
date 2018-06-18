@@ -5,7 +5,8 @@
     * [Source code editor](#source-code-editor)
     * [Graphics](#graphics)
     * [Infrastructure resources](#infrastructure-resources)
-2. [Documentation](#documentation)
+2. [Live demo](#live-demo)
+3. [Documentation](#documentation)
 
 ## Development setup
 
@@ -50,6 +51,11 @@
 * [Node.js, version 10.4.0](https://nodejs.org/)
 * [Express](http://expressjs.com/)
 * [Socket.IO](https://socket.io/)
+
+## Live demo
+
+* Client deployed on [Google Firebase](https://firebase.google.com/)
+* Server deployed on [Heroku](https://www.heroku.com/)
 
 ## Documentation
 
