@@ -66,5 +66,7 @@
 * [Angular Router: Query Parameters](https://alligator.io/angular/query-parameters/)
 * [Deploying on Google Firebase](https://firebase.google.com/docs/hosting/deploying)
 * [Deploying Node.js Apps on Heroku](https://devcenter.heroku.com/articles/deploying-nodejs)
+* [Play by Play: Fundamentals of Angular Testing](https://app.pluralsight.com/library/courses/play-by-play-fundamentals-of-angular-testing)
+* [Angular Unit Testing](https://codecraft.tv/courses/angular/unit-testing/overview/)
 
 
